@@ -22,6 +22,20 @@ Two questions about one relay between a live source and its viewers, asked of a 
 
 A three-viewer smoke test on a laptop was only used to check the program. Run 52973596580 is not used: one of its ten runners stopped between cases because the previous relay container had not been removed yet. The script was fixed and everything was run again.
 
+## Result (run 52974941432: 5 x64 and 5 arm64 runners; median, min–max)
+
+| Protocol and viewers | Cases | MB into the relay | MB out of the relay | worst age, slow viewer (s) | worst age, any other viewer (s) |
+| --- | --- | --- | --- | --- | --- |
+| moq-lite-07-1 | 10 | 12.76 (12.76–12.76) | 9.6 (9.58–9.6) | 1.91 (1.78–1.95) | – |
+| moq-lite-07-10 | 20 | 12.76 (12.76–12.76) | 123.61 (123.42–123.75) | 1.82 (1.76–1.95) | 0.09 (0.09–0.09) |
+| moq-transport-22-1 | 10 | 12.76 (12.76–12.76) | 12.67 (12.66–12.68) | 1.95 (1.82–1.96) | – |
+| moq-transport-22-10 | 20 | 12.76 (12.76–12.76) | 126.66 (126.3–126.81) | 1.95 (1.75–1.96) | 0.09 (0.09–0.09) |
+
+- The source sends the video to the relay once, whether one or ten people watch.
+- Only the viewer with the slow link falls behind.
+
+Raw logs: `results/52974941432/raw.tar.gz`. Run: https://github.com/linto-dev-lab/moq-relay-fanout-check/actions/runs/52974941432
+
 ## What this cannot say
 
 - Not a capacity benchmark. One relay only, no relay-to-relay hop, no real encoder or player, no random loss.

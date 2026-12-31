@@ -1,0 +1,66 @@
+{
+ "MB_into_relay": 12.76,
+ "MB_out_of_relay": 126.55,
+ "viewers": {
+  "v1": {
+   "frames": 807,
+   "shown": 786,
+   "worst_age_s": 1.96,
+   "worst_age_while_slow_s": 1.96
+  },
+  "v2": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  },
+  "v3": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  },
+  "v4": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  },
+  "v5": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  },
+  "v6": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  },
+  "v7": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  },
+  "v8": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  },
+  "v9": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  },
+  "v10": {
+   "frames": 1143,
+   "shown": 1143,
+   "worst_age_s": 0.09,
+   "worst_age_while_slow_s": 0.09
+  }
+ }
+}

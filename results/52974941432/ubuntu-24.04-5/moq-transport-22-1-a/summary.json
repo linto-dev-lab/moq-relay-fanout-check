@@ -1,0 +1,12 @@
+{
+ "MB_into_relay": 12.76,
+ "MB_out_of_relay": 12.67,
+ "viewers": {
+  "v1": {
+   "frames": 798,
+   "shown": 787,
+   "worst_age_s": 1.95,
+   "worst_age_while_slow_s": 1.95
+  }
+ }
+}
