@@ -8,8 +8,8 @@ mkdir -p "$out"
 bin=${BIN:-$PWD/target/release/moq-relay-fanout-check} SECS=40
 image=moqdev/moq-relay@sha256:44b75b094ae8013a38ff0c35bf30af5d3575d7bb1050296f91c8350fd306d2b8
 if [ -z "${RELAY:-}" ]; then
-  docker run -d --rm --name relay --network host $image --listen 0.0.0.0:4443 --listen-tls-generate lab.test --auth-public "" >/dev/null
-  trap 'docker logs relay > "$out/relay.log" 2>&1; docker kill relay >/dev/null' EXIT
+  docker run -d --name relay --network host $image --listen 0.0.0.0:4443 --listen-tls-generate lab.test --auth-public "" >/dev/null
+  trap 'docker logs relay > "$out/relay.log" 2>&1; docker rm -f relay >/dev/null' EXIT
 else
   $RELAY --listen 0.0.0.0:4443 --listen-tls-generate lab.test --auth-public "" > "$out/relay.log" 2>&1 & rp=$!
   trap 'kill $rp' EXIT

@@ -19,12 +19,11 @@ jobs:
       - run: cargo build --release --locked
       - run: |
           for v in moq-lite-07 moq-transport-22; do
-            for c in 1:a 10:a 10:b; do sudo ./run.sh "out/$v-$c" "${c%:*}" "$v"; done
+            for c in 1-a 10-a 10-b; do sudo ./run.sh "out/$v-$c" "${c%-*}" "$v"; done
           done
           sudo chown -R "$USER" out
           for d in out/*/; do echo "# $d"; python3 analyze.py "$d"; grep -o 'version.*' "$d/relay.log" | sort | uniq -c; done | tee out/summary.txt
           { lscpu | grep -E 'Model name|^CPU\(s\)'; uname -r; cargo --version; } > out/env.txt
-          for d in out/*:*; do mv "$d" "${d/:/-}"; done
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:

@@ -20,7 +20,7 @@ Two questions about one relay between a live source and its viewers, asked of a 
 - 2: "the others are not affected" means their worst age stays under 0.5 s on every runner while viewer 1's exceeds 1 s.
 - Ten viewers are run twice per protocol to see the spread.
 
-A three-viewer smoke test on a laptop was only used to check the program.
+A three-viewer smoke test on a laptop was only used to check the program. Run 52973596580 is not used: one of its ten runners stopped between cases because the previous relay container had not been removed yet. The script was fixed and everything was run again.
 
 ## What this cannot say
 
